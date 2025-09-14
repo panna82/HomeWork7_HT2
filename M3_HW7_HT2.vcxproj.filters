@@ -1,0 +1,123 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Исходные файлы">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Файлы заголовков">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Файлы ресурсов">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="EquilateralTriangle">
+      <UniqueIdentifier>{663f7d22-a66f-469a-ac32-5c4eadd9cdeb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="IsoscelesTriangle">
+      <UniqueIdentifier>{7fe759de-728a-4895-8688-9b86c9f4e980}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Parallelogram">
+      <UniqueIdentifier>{c21975a5-3746-4ace-b9c8-b60e23592b66}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Quadrangle">
+      <UniqueIdentifier>{590534e3-7cee-4cd3-b34b-ecfa9570e1bf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="RangleTriangle">
+      <UniqueIdentifier>{118f89af-ee43-41c1-95e1-1996f83cf13a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Rectangl">
+      <UniqueIdentifier>{0307a2be-7fe1-4678-95c2-c7bc38aea404}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Rhomb">
+      <UniqueIdentifier>{2b96a6ac-3c80-4733-b87c-bd2040153524}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shape">
+      <UniqueIdentifier>{624c80d0-f325-43c9-8d8e-0953d002bc1c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Square">
+      <UniqueIdentifier>{f1bcac1e-bd9d-4fd7-988d-7268214c789d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Triangle">
+      <UniqueIdentifier>{2372cb45-c6b4-4355-b22e-edc410fff230}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Exception">
+      <UniqueIdentifier>{4642c95c-35cc-45c9-a756-9c2a43e31dd1}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="M3_HW7_HT2.cpp">
+      <Filter>Исходные файлы</Filter>
+    </ClCompile>
+    <ClCompile Include="EquilateralTriangle.cpp">
+      <Filter>EquilateralTriangle</Filter>
+    </ClCompile>
+    <ClCompile Include="IsoscelesTriangle.cpp">
+      <Filter>IsoscelesTriangle</Filter>
+    </ClCompile>
+    <ClCompile Include="Parallelogram.cpp">
+      <Filter>Parallelogram</Filter>
+    </ClCompile>
+    <ClCompile Include="Quadrangle.cpp">
+      <Filter>Quadrangle</Filter>
+    </ClCompile>
+    <ClCompile Include="RangleTriangle.cpp">
+      <Filter>RangleTriangle</Filter>
+    </ClCompile>
+    <ClCompile Include="Rectangl.cpp">
+      <Filter>Rectangl</Filter>
+    </ClCompile>
+    <ClCompile Include="Rhomb.cpp">
+      <Filter>Rhomb</Filter>
+    </ClCompile>
+    <ClCompile Include="Shape.cpp">
+      <Filter>Shape</Filter>
+    </ClCompile>
+    <ClCompile Include="Square.cpp">
+      <Filter>Square</Filter>
+    </ClCompile>
+    <ClCompile Include="Triangle.cpp">
+      <Filter>Triangle</Filter>
+    </ClCompile>
+    <ClCompile Include="Exception.cpp">
+      <Filter>Exception</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="EquilateralTriangle.h">
+      <Filter>EquilateralTriangle</Filter>
+    </ClInclude>
+    <ClInclude Include="IsoscelesTriangle.h">
+      <Filter>IsoscelesTriangle</Filter>
+    </ClInclude>
+    <ClInclude Include="Parallelogram.h">
+      <Filter>Parallelogram</Filter>
+    </ClInclude>
+    <ClInclude Include="Quadrangle.h">
+      <Filter>Quadrangle</Filter>
+    </ClInclude>
+    <ClInclude Include="RangleTriangle.h">
+      <Filter>RangleTriangle</Filter>
+    </ClInclude>
+    <ClInclude Include="Rectangl.h">
+      <Filter>Rectangl</Filter>
+    </ClInclude>
+    <ClInclude Include="Rhomb.h">
+      <Filter>Rhomb</Filter>
+    </ClInclude>
+    <ClInclude Include="Shape.h">
+      <Filter>Shape</Filter>
+    </ClInclude>
+    <ClInclude Include="Square.h">
+      <Filter>Square</Filter>
+    </ClInclude>
+    <ClInclude Include="Triangle.h">
+      <Filter>Triangle</Filter>
+    </ClInclude>
+    <ClInclude Include="Exception.h">
+      <Filter>Exception</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
